@@ -1,0 +1,470 @@
+/*Base styles*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/* Styling the body of webpages*/
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f9f9f9;
+  font-size: 16px;
+}
+/* Header styling */
+header {
+  background-color: #00013a;
+  color: white;
+  padding: 1.5rem 2rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  top: 0;
+  text-align: center;
+}
+.header-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+header .logo {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background-color: rgb(0, 0, 0);
+  padding: 5px;
+  border: 3px solid #ffffff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+.site-title {
+  font-size: 3rem;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+  margin: 0;
+}
+/*Navigation links styling*/
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+.nav-link {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 0.5rem 1rem;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  font-size: 18px;
+}
+.nav-link:hover {
+  background-color: rgb(10, 0, 145);
+  transform: translateY(-2px);
+}
+/* Main content styling */
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+/* Banner section styling*/
+#banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background-color: #000152;
+  color: white;
+  border-radius: 10px;
+  margin-bottom: 1.8rem;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+/* 2nd banner section styling */
+#banner2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  padding: 2rem;
+  background-color: #000152;
+  color: white;
+  border-radius: 10px;
+  margin-bottom: 1.8rem;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+#banner2 .logo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background-color: rgb(0, 0, 0);
+  padding: 10px;
+  border: 5px solid #ffffff;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+  flex-shrink: 0;
+}
+/*Styling welcome heading*/
+#welcoming {
+  font-size: 2.2rem;
+  font-weight: bold;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+/*Styling the headings(banners)*/
+#welcoming,
+#menu,
+#specials,
+#contact {
+  font-size: 2.2rem;
+  font-weight: bold;
+}
+/* Welcome message styling */
+#welcome_message {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  margin-bottom: 2rem;
+  text-align: center;
+}
+p#message2 {
+  font-size: 18px;
+}
+/* Menu section styling */
+section#menu {
+  background-image: url(image/collage.jpg);
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  margin-bottom: 2rem;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 15px;
+  padding: 25px;
+  margin: 25px 0;
+  color: white;
+  box-shadow: 0 8px 25px rgba(0, 1, 58, 0.3);
+  border: 2px solid #ffffff;
+  position: relative;
+  overflow: hidden;
+  min-height: 300px;
+}
+/* Blur effect for menu background */
+section#menu::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+   /* Adding dark overlay with less opacity to keep text readable */
+  background: rgba(0, 0, 0, 0.192);
+  /* Blur effect  */
+  backdrop-filter: blur(3px); 
+  z-index: 1;
+}
+/* Ensure menu content stays infront of the blur */
+section#menu h2,
+section#menu table {
+  position: relative;
+  z-index: 2;
+}
+/*Styling menu heading 2*/
+section#menu h2 {
+  color: #ffffff;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin: 2rem 0 1rem 0;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #ffffff;
+}
+section#menu h2:first-of-type {
+  margin-top: 0;
+}
+/*Styling menu table*/
+section#menu table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 2rem;
+  border: 2px solid rgb(255, 255, 255);
+}
+/*Styling table headers*/
+section#menu th {
+  background-color: #00027a;
+  color: rgb(255, 255, 255);
+  padding: 0.5rem;
+  text-align: left;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border: 2px solid rgb(255, 255, 255);
+}
+/*Styling data cells*/
+section#menu td {
+  padding: 0.6rem;
+  border: 2px solid rgb(255, 255, 255);
+  font-size: 14px;
+}
+/*Add hover effect for table rows*/
+section#menu tr:hover {
+  background-color: #53535383;
+}
+/* Specials section styling */
+#specials-content {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  margin-bottom: 2rem;
+}
+/* Adding blurred background to special platter */
+.special-offer {
+  background-image: url(image/platter.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 15px;
+  padding: 25px;
+  margin: 25px 0;
+  color: white;
+  box-shadow: 0 8px 25px rgba(0, 1, 58, 0.3);
+  border: 2px solid #ffffff;
+  position: relative;
+  overflow: hidden;
+  min-height: 300px;
+}
+/* Dark blur overlay */
+.special-offer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  /* Dark overlay */
+  background: rgba(0, 0, 0, 0.6); 
+  /* Blur effect */
+  backdrop-filter: blur(2px); 
+  z-index: 1;
+}
+.special-content {
+  position: relative;
+  z-index: 2;
+}
+/* Adding blurred background to date night special */
+.special-offer.romantic {
+  background-image: url(image/couple.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 15px;
+  padding: 25px;
+  margin: 25px 0;
+  color: white;
+  box-shadow: 0 8px 25px rgba(0, 1, 58, 0.3);
+  border: 2px solid #ffffff;
+  position: relative;
+  overflow: hidden;
+  min-height: 300px;
+}
+/* Dark blur overlay */
+.special-offer.romantic::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  /* Dark overlay */
+  background: rgba(0, 0, 0, 0.6); 
+  /* Blur effect */
+  backdrop-filter: blur(2px); 
+  z-index: 1;
+}
+/* Adding blurred background to family special */
+.special-offer.family {
+  background-image:url(image/family.jpg) ;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 15px;
+  padding: 25px;
+  margin: 25px 0;
+  color: white;
+  box-shadow: 0 8px 25px rgba(0, 1, 58, 0.3);
+  border: 2px solid #ffffff;
+  position: relative;
+  overflow: hidden;
+  min-height: 300px;
+}
+.special-offer.family::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  /* Dark overlay */
+  background: rgba(0, 0, 0, 0.6);
+  /* Blur effect */ 
+  backdrop-filter: blur(2px); 
+  z-index: 1;
+}
+/*Special's heading styling*/
+.special-content h3 {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #ffffff;
+}
+/*Special's description styling*/
+.special-description {
+  margin-bottom: 20px;
+  opacity: 0.9;
+}
+/*Styling prices*/
+.price-container {
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 15px;
+}
+
+.original-price {
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+
+.special-price {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #ffffff;
+}
+/*Styling the badge of the special*/
+.special-badge {
+  background: #000000;
+  color: #ffffff;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-weight: bold;
+  position: absolute;
+  top: 20px;
+  right: 20px;
+}
+
+/* Contact Page Styles */
+.reservation-form,
+.contact-info {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  margin-bottom: 2rem;
+}
+/*Styling headings on contact page*/
+.reservation-form h3,
+.contact-info h3 {
+  color: #00013a;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+/*Styling the full form*/
+.form-group {
+  margin-bottom: 1.5rem;
+}
+/*Styling the labels*/
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+  color: #00013a;
+}
+/*Styling the input fields*/
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 0.8rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #000152;
+}
+/*Styling the submit button*/
+.submit-btn {
+  width: 100%;
+  background-color: #00013a;
+  color: white;
+  padding: 1rem;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+/*Adding hover effect to submit button*/
+.submit-btn:hover {
+  background-color: #000269;
+}
+/*Displaying th contact details beneath each other*/
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+/*Styling the headings*/
+.contact-item h4 {
+  color: #00013a;
+  margin-bottom: 0.5rem;
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+/*Styling the text*/
+.contact-item p {
+  line-height: 1.8rem;
+}
+
+/* Footer styling */
+footer {
+  background-color: #00013a;
+  color: white;
+  text-align: center;
+  padding: 1.5rem;
+  margin-top: 2rem;
+}
+
+/*Overall styling for consistency*/
+p,
+.form-group input,
+.form-group select,
+.special-description,
+.contact-item p {
+  font-size: 14px;
+}
+
+/* Making all buttons and interactive elements consistent */
+button,
+.submit-btn{
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+}
+
+/* Ensure all headings is bold */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+}
+/*styling footer text*/
+p#footer {
+  font-size: 18px;
+  font-weight: bold;
+}
